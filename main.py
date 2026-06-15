@@ -1,0 +1,3 @@
+import umt
+
+umt.simulate()
